@@ -1,4 +1,4 @@
-# Recortador de Clases y Audios por Fragmentos
+# Recortador de Audios por Fragmentos
 
 Aplicación de escritorio en Python (Tkinter) pensada para escuchar audios largos —como clases, charlas o grabaciones— y marcar, ordenar, guardar y exportar múltiples fragmentos en lote con etiquetas e índice CSV, utilizando ffmpeg (vía imageio-ffmpeg) y pygame para la vista previa.
 
